@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups
+*~
+*.swp
+*.swo
+
+# Sensitive data
+*.key
+*.pem
+.env
+secrets/
+
+# IDE
+.vscode/
+.idea/
